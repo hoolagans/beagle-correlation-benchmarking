@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<!--<ServerGarbageCollection>false</ServerGarbageCollection>-->
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="ILGPU" Version="1.5.1" />
+		<PackageReference Include="ILGPU.Algorithms" Version="1.5.1" />
+		<PackageReference Include="MathNet.Numerics" Version="5.0.0" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\..\Frameworks\WebMonk\WebMonk\WebMonk.csproj" />
+	</ItemGroup>
+
+</Project>
